@@ -3,7 +3,7 @@ name = "SigmaOS-printer-sharing"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS printer-sharing component - printing"
+description = "SigmaOS printer-sharing component - backend dispatch"
 
 [lib]
 name = "printer_sharing"

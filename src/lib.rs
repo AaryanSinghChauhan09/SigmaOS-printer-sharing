@@ -1,5 +1,9 @@
 //! printer-sharing — backend-dispatch library.
+//!
+//! Plus a CUPS model: cupsd.conf directives + Limit-block access
+//! evaluation, printers.conf queues, PPD options, URI validation.
 #![forbid(unsafe_code)]
+pub mod cups;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};

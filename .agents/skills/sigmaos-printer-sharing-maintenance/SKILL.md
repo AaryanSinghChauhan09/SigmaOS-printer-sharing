@@ -1,6 +1,6 @@
 ---
 name: sigmaos-printer-sharing-maintenance
-description: Maintain SigmaOS-printer-sharing (system): Printer Sharing
+description: "Maintain SigmaOS-printer-sharing (system): Printer Sharing"
 ---
 
 # SigmaOS-printer-sharing Maintenance & Parity Skill

@@ -7,7 +7,7 @@ description = "Printer Sharing"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-printer-sharing"]
 depends_on = []
 
 [maturity]

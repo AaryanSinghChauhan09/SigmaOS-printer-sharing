@@ -4,7 +4,7 @@ Printer Sharing
 
 ## Overview
 
-`SigmaOS-printer-sharing` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-printer-sharing` — Printer Sharing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

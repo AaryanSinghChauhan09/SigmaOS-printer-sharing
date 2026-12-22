@@ -3,7 +3,7 @@ name = "SigmaOS-printer-sharing"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Printer Sharing"
+description = "Printer sharing — backend-dispatch library for SigmaOS print components"
 upstream = []
 
 [contract]

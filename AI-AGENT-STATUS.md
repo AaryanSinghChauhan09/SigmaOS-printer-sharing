@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-printer-sharing
-- **Description:** Printer Sharing
+- **Description:** Printer sharing — backend-dispatch library for SigmaOS print components
 - **Implementation:** Rust — 4 source file(s), ~612 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

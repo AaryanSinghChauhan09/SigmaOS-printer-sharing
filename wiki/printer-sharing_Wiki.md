@@ -1,6 +1,6 @@
 # SigmaOS-printer-sharing Component Wiki
 
-Printer Sharing
+Printer sharing — backend-dispatch library for SigmaOS print components
 
 ## Component contract
 

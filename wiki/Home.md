@@ -1,10 +1,10 @@
 # SigmaOS-printer-sharing
 
-Printer Sharing
+Printer sharing — backend-dispatch library for SigmaOS print components
 
 ## Overview
 
-`SigmaOS-printer-sharing` — Printer Sharing. It follows the fleet-wide
+`SigmaOS-printer-sharing` — Printer sharing — backend-dispatch library for SigmaOS print components. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -1,6 +1,6 @@
 # SigmaOS-printer-sharing
 
-- **Description:** Printer Sharing
+- **Description:** Printer sharing — backend-dispatch library for SigmaOS print components
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~602 non-empty LOC
 - **Tests:** `tests/` present

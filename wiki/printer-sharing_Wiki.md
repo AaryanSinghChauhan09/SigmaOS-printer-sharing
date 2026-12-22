@@ -4,7 +4,7 @@ Printer Sharing
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-printer-sharing`
 - **Maturity:** Implemented
 - **Language:** rust
 
